@@ -2,7 +2,7 @@
 
 ### Software Developer 💻
 
-Tenho 18 anos, me formando em **Desenvolvimento de Sistemas**, interessada em criar aplicações, explorar novas tecnologias e transformar ideias em código.
+Formada em **Desenvolvimento de Sistemas**, com interesse em desenvolvimento de software, criação de aplicações e exploração de novas tecnologias. Gosto de transformar ideias em soluções digitais, desenvolver projetos e aprimorar continuamente meus conhecimentos em tecnologia.
 
 ---
 
@@ -26,3 +26,17 @@ Tenho 18 anos, me formando em **Desenvolvimento de Sistemas**, interessada em cr
 <div align="center">
  <img src="https://raw.githubusercontent.com/carolfantinate/carolfantinate/output/pacman-contribution-graph-dark.svg">
 </div>
+
+---
+
+## 📫 Contato
+
+<p align="center">
+  <a target="_blank" href="https://www.linkedin.com/in/caroline-fantinate/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a target="_blank" href="mailto:carolfantinate.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
